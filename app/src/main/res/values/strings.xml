@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GlassWidgets</string>
+    <string name="widget_clock_calendar_name">Glass Clock &amp; Calendar</string>
+    <string name="widget_clock_calendar_desc">Frosted glass digital clock with Hijri and Gregorian dates.</string>
+    <string name="widget_prayer_times_name">Glass Prayer Times</string>
+    <string name="widget_prayer_times_desc">Daily prayer schedule with next prayer countdown in glass style.</string>
+    <string name="widget_weather_name">Glass Weather</string>
+    <string name="widget_weather_desc">Current temperature, condition, and forecast in frosted glass.</string>
+    <string name="widget_quick_note_name">Glass Quick Note</string>
+    <string name="widget_quick_note_desc">Pinned productivity note and daily focus checklist.</string>
+</resources>

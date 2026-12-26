@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ويدجت زجاجي</string>
+    <string name="widget_clock_calendar_name">الساعة والتقويم الزجاجي</string>
+    <string name="widget_clock_calendar_desc">ساعة رقمية بتصميم زجاجي مع التاريخ الهجري والميلادي.</string>
+    <string name="widget_prayer_times_name">مواقيت الصلاة الزجاجية</string>
+    <string name="widget_prayer_times_desc">جدول الصلوات الخمس والوقت المتبقي للصلاة القادمة بتصميم زجاجي.</string>
+    <string name="widget_weather_name">الطقس الزجاجي</string>
+    <string name="widget_weather_desc">درجة الحرارة وحالة الطقس والتوقعات بتصميم زجاجي شفاف.</string>
+    <string name="widget_quick_note_name">ملاحظة سريعة زجاجية</string>
+    <string name="widget_quick_note_desc">ملاحظة إنتاجية مثبتة وقائمة مهام يومية.</string>
+</resources>
